@@ -1,3 +1,6 @@
+### Auto-reserve
+Set up tracking for a search term, and automatically place a reservation when a book matching the search term becomes available. (E.g. "reserve Harry Potter and the Cursed Child ASAP!!!")
+
 ### Auto-renewal
 Auto-renew loans when they are about to expire.
 
