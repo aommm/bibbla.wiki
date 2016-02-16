@@ -32,3 +32,6 @@ CREATE TABLE bib_loan (
   auto_renew BOOLEAN
 );
 ```
+
+### Get closest library for given book
+Functionality to get where the closes library is that has the given book
