@@ -15,7 +15,10 @@ Then renews them if possible.
 CREATE TABLE bib_user (
   id SERIAL NOT NULL,
   username TEXT NOT NULL,
-  password TEXT NOT NULL
+  password TEXT NOT NULL,
+  gotlib_surname TEXT,
+  gotlib_code TEXT,
+  gotlib_pin TEXT
 );
 
 CREATE TABLE bib_book (
